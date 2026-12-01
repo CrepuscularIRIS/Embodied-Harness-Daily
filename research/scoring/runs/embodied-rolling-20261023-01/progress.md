@@ -266,3 +266,10 @@
 - 本班 L2 终态（28 篇）：to_l3 16、park 10、to_l2 2（2611.29377、2611.30111 无 HTML 版仅摘要）。
 - 漏检抽查：seed 20261128，名额 2，池 1，抽中 2611.34115（维持 P1/vertical_port，无漏检）；欠账 1 滚存。
 - 当日池 to_l3（7 天窗口）= 16；老积压 44。
+
+## 2026-12-01 patrol + day shift (glm-5.4[1m])
+- Digest c59ca30 (+12 candidates): ingest 12 → corpus 1589→1601 (queue/2026-12-01-1417; arXiv 429/503 退避 6 次后成功); L1 inc-l1-21 12/12 (全 to_l2)
+- L2 inc-l2-23 (6): 4 P3/confirmed/to_l3 (36868 门控 RSI, 37676 RALLY, 38435 ReflexMem, 39194 ATLAS); 35981 P2/park; 39306 P2/pending_experiment/to_l2
+- L2 inc-l2-24 (6): 5 P3/confirmed/to_l3 (39595 harness-only RSI 六级量表, 40563 CaAP, 40568 LabApprentice, 40769 RoboVerify, 41846 Harness²); 39655 P2/park
+- 抽查 seed 20261201：名额 1、池 0 → 欠账 1 滚存
+- Day shift selection-025: 2611.30957 SayDo 发布 (对 27350 同题破例；ready 73→74)
