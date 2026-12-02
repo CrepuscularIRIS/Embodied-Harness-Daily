@@ -273,3 +273,5 @@
 - L2 inc-l2-24 (6): 5 P3/confirmed/to_l3 (39595 harness-only RSI 六级量表, 40563 CaAP, 40568 LabApprentice, 40769 RoboVerify, 41846 Harness²); 39655 P2/park
 - 抽查 seed 20261201：名额 1、池 0 → 欠账 1 滚存
 - Day shift selection-025: 2611.30957 SayDo 发布 (对 27350 同题破例；ready 73→74)
+- L2 inc-l2-25 (6): 2 P3/confirmed/to_l3 (01109 TouchMem-SkillOpt, 01893 KARD P2→P3 Q1 升 measured_own); 00846/01225/01281 P2 park; 02290 GigaEvo-Robotics P2/park (维持 open_failure 非 vertical_port；抽查篇, audit 维持)
+- Day shift selection-026: 36868/37676/41846 发布 (ready 74→77); C-026-1 (40563 CaAP q4 partial→fits) 修订落档
