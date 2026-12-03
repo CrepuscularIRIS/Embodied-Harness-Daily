@@ -275,3 +275,9 @@
 - Day shift selection-025: 2611.30957 SayDo 发布 (对 27350 同题破例；ready 73→74)
 - L2 inc-l2-25 (6): 2 P3/confirmed/to_l3 (01109 TouchMem-SkillOpt, 01893 KARD P2→P3 Q1 升 measured_own); 00846/01225/01281 P2 park; 02290 GigaEvo-Robotics P2/park (维持 open_failure 非 vertical_port；抽查篇, audit 维持)
 - Day shift selection-026: 36868/37676/41846 发布 (ready 74→77); C-026-1 (40563 CaAP q4 partial→fits) 修订落档
+
+## 2026-12-03 patrol + day shift (glm-5.4[1m])
+- Digest c14464f (+12 candidates): ingest 12 → corpus 1613→1625 (queue/2026-12-03-1345); L1 inc-l1-23 12/12 (11 to_l2, 1 park 03411)
+- L2 inc-l2-27 (6): 2 P3/confirmed/to_l3 (02981 ANCHOR 导航 harness, 03729 带验证的纠正重规划); 03077 P2→P1/vertical_port (LLM 域 OPD 逐字移植); 02952 P3/pending_experiment/to_l2; 03276/03777 P2 park
+- L2 inc-l2-28 (6): 1 P3/confirmed/to_l3 (03306 冻结 VLM 自导探索); 02557 Neso / 02930 CaP-X 审计 P3/pending_experiment/to_l2; 03411 USDCraft v2 P2/park (B 类边界收录，抽查 P1→P2); 04008 Cog-WM P1/park; 04330 StageCraft P2/park
+- 抽查 seed 20261203 → 2612.03411 改判 P1→P2（留出物体收益与模块消融成立），仍 park
