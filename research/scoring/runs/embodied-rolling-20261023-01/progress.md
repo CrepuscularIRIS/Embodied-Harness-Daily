@@ -281,3 +281,10 @@
 - L2 inc-l2-27 (6): 2 P3/confirmed/to_l3 (02981 ANCHOR 导航 harness, 03729 带验证的纠正重规划); 03077 P2→P1/vertical_port (LLM 域 OPD 逐字移植); 02952 P3/pending_experiment/to_l2; 03276/03777 P2 park
 - L2 inc-l2-28 (6): 1 P3/confirmed/to_l3 (03306 冻结 VLM 自导探索); 02557 Neso / 02930 CaP-X 审计 P3/pending_experiment/to_l2; 03411 USDCraft v2 P2/park (B 类边界收录，抽查 P1→P2); 04008 Cog-WM P1/park; 04330 StageCraft P2/park
 - 抽查 seed 20261203 → 2612.03411 改判 P1→P2（留出物体收益与模块消融成立），仍 park
+
+## 2026-12-04 patrol + day shift (glm-5.4[1m])
+- Digest f28f896 (+12 candidates): ingest 12 → corpus 1625→1637 (queue/2026-12-04-1349, arXiv 超时退避 1 次后成功); L1 inc-l1-24 12/12 (全 to_l2)
+- L2 inc-l2-29 (6): 2 P3/confirmed/to_l3 (04415 InSync 回合级信用分配, 04896 PAT VLA×编排器共训); 05002 ManipISA / 05163 EviPilot P2→P3 (pending_experiment / pending_material, to_l2); 05107 HandoffSelect P2→P1/park (仅单任务); 05148 CARE-VLA P2/park
+- L2 inc-l2-30 (6): 2 P3/confirmed/to_l3 (05553 3DWorld-Nav World-as-Interface, 06252 Agentic Data Curation 教师-学生差距); 05648 四阶段轨迹诊断 / 05833 ADLIB P3/pending_material/to_l2; 05579 Agentic TPO P2→P3/pending_experiment/to_l2; 05836 WET-OP Bench OOS exclude (被评对象仅 VLA/WAM, 无 harness 在环)
+- 抽查 floor(10%×12)=1，池 0 → 欠账 1 滚存
+- Day shift selection-028: 03306 冻结 VLM 自导探索 / 03729 ActiveMoMa 发布 (ready 80→82)
