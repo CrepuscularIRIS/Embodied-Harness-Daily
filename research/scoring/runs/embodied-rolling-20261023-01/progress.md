@@ -288,3 +288,10 @@
 - L2 inc-l2-30 (6): 2 P3/confirmed/to_l3 (05553 3DWorld-Nav World-as-Interface, 06252 Agentic Data Curation 教师-学生差距); 05648 四阶段轨迹诊断 / 05833 ADLIB P3/pending_material/to_l2; 05579 Agentic TPO P2→P3/pending_experiment/to_l2; 05836 WET-OP Bench OOS exclude (被评对象仅 VLA/WAM, 无 harness 在环)
 - 抽查 floor(10%×12)=1，池 0 → 欠账 1 滚存
 - Day shift selection-028: 03306 冻结 VLM 自导探索 / 03729 ActiveMoMa 发布 (ready 80→82)
+
+## 2026-12-07 patrol + day shift (glm-5.4[1m])
+- Digest 21b9163 (+12 candidates): ingest 12 → corpus 1637→1649 (queue/2026-12-07-1345); L1 inc-l1-25 12/12 (11 to_l2, 1 OOS 07016 EleNav 动作分块模仿策略无 LLM 在环)
+- L2 inc-l2-31 (6): 3 P3/confirmed/to_l3 (06958 物体指代条件化, 07080 噪声诊断+预注册嫁接门控, 07435 AgentHOI); 06597 / 06747 / 07934 Cléo P2 park
+- L2 inc-l2-32 (5): 2 P3/confirmed/to_l3 (06920 时钟作为唯一切换量, 07064 STOP 审计 尺度误差 129→20); 06860 P3/pending_material/to_l2 (Table 4/5/§4.5 截断); 06775 RSI 调查 OOS exclude (survey); 07980 AOPSI OOS exclude (纯策略权重训练, 无 LLM/VLM 在环)
+- 抽查 floor(10%×11)=1，池 0 → 欠账 1 滚存
+- Day shift selection-031: 当日池 9（无新进 L2）→ 单席派发, 结果见 selections/selection-031.md
