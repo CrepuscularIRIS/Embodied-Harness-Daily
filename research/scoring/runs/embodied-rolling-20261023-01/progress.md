@@ -295,3 +295,9 @@
 - L2 inc-l2-32 (5): 2 P3/confirmed/to_l3 (06920 时钟作为唯一切换量, 07064 STOP 审计 尺度误差 129→20); 06860 P3/pending_material/to_l2 (Table 4/5/§4.5 截断); 06775 RSI 调查 OOS exclude (survey); 07980 AOPSI OOS exclude (纯策略权重训练, 无 LLM/VLM 在环)
 - 抽查 floor(10%×11)=1，池 0 → 欠账 1 滚存
 - Day shift selection-031: 当日池 9（无新进 L2）→ 单席派发, 结果见 selections/selection-031.md
+
+## 2026-12-08 patrol (glm-5.4[1m])
+- Digest d10c2cf (+12 candidates): ingest 12 → corpus 1649→1661 (queue/2026-12-08-1345); L1 inc-l1-26 12/12 (11 to_l2, 1 park 09613 AeroPilot vertical_port P1)
+- L2 inc-l2-33 (6): 2 P3/confirmed/to_l3 (08956 LoopVLN, 10332 Code as DAgger); 08756 SteeringRSI P3/pending_material/to_l2; 11024 R²SI P3→P2/incremental/park; 08766 Social Harness P2→P1/misfit/park (VLM judge 未经人工校验); 10357 CARIO P2/park
+- L2 inc-l2-34 (6): 3 P3/confirmed/to_l3 (10501 e2RUA, 10533 ToaSt, 09771 WiLingo-Nav); 08595 Mira P3/pending_experiment/to_l2 (混策交接未隔离); 08837 RoboEden P2→P3/pending_experiment/to_l2 (98.6% 在练习所用重建场景上); 09613 AeroPilot 抽查维持 P1/park
+- 抽查 seed 20261208 → 2612.09613 维持 vertical_port/P1/park，无漏检
