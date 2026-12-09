@@ -301,3 +301,9 @@
 - L2 inc-l2-33 (6): 2 P3/confirmed/to_l3 (08956 LoopVLN, 10332 Code as DAgger); 08756 SteeringRSI P3/pending_material/to_l2; 11024 R²SI P3→P2/incremental/park; 08766 Social Harness P2→P1/misfit/park (VLM judge 未经人工校验); 10357 CARIO P2/park
 - L2 inc-l2-34 (6): 3 P3/confirmed/to_l3 (10501 e2RUA, 10533 ToaSt, 09771 WiLingo-Nav); 08595 Mira P3/pending_experiment/to_l2 (混策交接未隔离); 08837 RoboEden P2→P3/pending_experiment/to_l2 (98.6% 在练习所用重建场景上); 09613 AeroPilot 抽查维持 P1/park
 - 抽查 seed 20261208 → 2612.09613 维持 vertical_port/P1/park，无漏检
+
+## 2026-12-09 patrol + day shift (glm-5.4[1m])
+- Digest e24e2a9 (+12 candidates): ingest 12 → corpus 1661→1673 (queue/2026-12-09-1344); L1 inc-l1-27 12/12 (全 to_l2)
+- L2 inc-l2-35 (6): 2 P3/confirmed/to_l3 (27182 TRIP 同 agent turn-based 对照把差异隔离到 tripwire XR 31.0→38.7%, 真机干扰 25/40 对 5/40; 13474 CoEvoDAgger 不完美教师需搜索 81.8→11.2%, Full-Takeover 损害保持 33.0 对 41.5); 12448 Kinex P3/pending_material/to_l2 (缺 §4.2; 零样本对比整 harness 对整 harness, 稳定收益是成本 2.4–4.8×——RSI 仓同篇判 P1 vertical_port, 归属待对齐); 13193 Robota-RSI P3→P2/incremental/park (340 回合面板即开发面板, 无留出; 与 11024 对照非 vertical_port); 12633 HexaShell 扩展 P2/park; 13580 FlashRUA P2→P1/local/park (Clock-Only 5/10 且墙钟最短)
+- L2 inc-l2-36 (6): 2 P3/confirmed/to_l3 (12911 盲重规划 vs 硬选择 配对差 12 区间不含零; 13239 PhysGuide 去数值估计 68.00→23.50); 11870 AeroLab P3/pending_material/to_l2 (结果章 §6–7 未缓存); 12095 P3/pending_experiment/to_l2 (整包比较无"只拒绝不搜索"臂); 13192 P3/pending_material/to_l2 (真机图如何构建未缓存); 12919 PreFlight P2/park (同检查点配对 +1/125 处于重跑噪声第 70 百分位)
+- 抽查 floor(10%×12)=1 但 park/P1 池 0, 欠账 1 滚存; L2 席一次误写 .part 临时文件已即删
