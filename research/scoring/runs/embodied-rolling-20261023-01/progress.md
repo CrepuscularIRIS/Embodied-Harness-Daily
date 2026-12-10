@@ -307,3 +307,10 @@
 - L2 inc-l2-35 (6): 2 P3/confirmed/to_l3 (27182 TRIP 同 agent turn-based 对照把差异隔离到 tripwire XR 31.0→38.7%, 真机干扰 25/40 对 5/40; 13474 CoEvoDAgger 不完美教师需搜索 81.8→11.2%, Full-Takeover 损害保持 33.0 对 41.5); 12448 Kinex P3/pending_material/to_l2 (缺 §4.2; 零样本对比整 harness 对整 harness, 稳定收益是成本 2.4–4.8×——RSI 仓同篇判 P1 vertical_port, 归属待对齐); 13193 Robota-RSI P3→P2/incremental/park (340 回合面板即开发面板, 无留出; 与 11024 对照非 vertical_port); 12633 HexaShell 扩展 P2/park; 13580 FlashRUA P2→P1/local/park (Clock-Only 5/10 且墙钟最短)
 - L2 inc-l2-36 (6): 2 P3/confirmed/to_l3 (12911 盲重规划 vs 硬选择 配对差 12 区间不含零; 13239 PhysGuide 去数值估计 68.00→23.50); 11870 AeroLab P3/pending_material/to_l2 (结果章 §6–7 未缓存); 12095 P3/pending_experiment/to_l2 (整包比较无"只拒绝不搜索"臂); 13192 P3/pending_material/to_l2 (真机图如何构建未缓存); 12919 PreFlight P2/park (同检查点配对 +1/125 处于重跑噪声第 70 百分位)
 - 抽查 floor(10%×12)=1 但 park/P1 池 0, 欠账 1 滚存; L2 席一次误写 .part 临时文件已即删
+
+## 2026-12-10 patrol + day shift (glm-5.4[1m])
+- Digest 2482378 (+11 candidates, 2 updates): ingest 11 → corpus 1673→1684 (queue/2026-12-10-1344); L1 inc-l1-28 11/11 (全 to_l2)
+- L2 inc-l2-37 (6): 1 P3/confirmed/to_l3 (14378 DaP 同一 Claude Opus 5.5 同一接口下唯一差别是接触片段 40/50 对 9/50; 程序先在评测任务上真机精炼); 13848 APE P3/pending_experiment/to_l2 (+17.1pp 恢复用规则技能库, 诊断贡献未隔离); 14377 MobileRUA P2/park (非 vertical_port: 可达性/跨房间/双臂为新约束; 但跨系统增益与骨干差混在一起); 14682 PACE P3→P2/incremental (阶段索引 replay 与均匀 replay 持平 151 对 150); 14496/14929 P2 park
+- L2 inc-l2-38 (5): 3 P3/confirmed/to_l3 (13899 CaP-Safe 安全分降 28/32% 远大于任务完成降 11/15%; 15093 RoboLive 目标接地单独切换 运动物体 32.3% vs agentic 基线 0; 15228 RoboExam 同预算有无预测 +1.33pp CI 含零——与池内 10501 e2RUA 共用同一套件, 供去重); 15352 Robot Daily Exam P3/pending_experiment/to_l2 (跨日自我改进未隔离, 每配置一次 10 天运行; 跨仓 RSI 侧 pending_material); 15479 RobotArena∞360 → out_of_scope/exclude (被评对象 6 个 VLA 策略无 harness 在环, 按 2612.05836 同口径)
+- 抽查 floor(10%×11)=1 但池 0, 欠账累计 2
+- Day shift selection-034: 当日池 10 篇, 进行中
