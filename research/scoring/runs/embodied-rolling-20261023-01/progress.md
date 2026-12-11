@@ -314,3 +314,6 @@
 - L2 inc-l2-38 (5): 3 P3/confirmed/to_l3 (13899 CaP-Safe 安全分降 28/32% 远大于任务完成降 11/15%; 15093 RoboLive 目标接地单独切换 运动物体 32.3% vs agentic 基线 0; 15228 RoboExam 同预算有无预测 +1.33pp CI 含零——与池内 10501 e2RUA 共用同一套件, 供去重); 15352 Robot Daily Exam P3/pending_experiment/to_l2 (跨日自我改进未隔离, 每配置一次 10 天运行; 跨仓 RSI 侧 pending_material); 15479 RobotArena∞360 → out_of_scope/exclude (被评对象 6 个 VLA 策略无 harness 在环, 按 2612.05836 同口径)
 - 抽查 floor(10%×11)=1 但池 0, 欠账累计 2
 - Day shift selection-034: 当日池 10 篇, 进行中
+
+## 2026-12-11 patrol + day shift (glm-5.4[1m])
+- Digest 52b645a (+12 candidates, 2 updates): ingest 12 → corpus 1684→1696 (queue/2026-12-11-1415); L1 inc-l1-29 12/12 (11 to_l2, 1 park 15907 Prompt2Fly vertical_port/asserted); arXiv 429 并行入库失败 → 串行后一次通过
