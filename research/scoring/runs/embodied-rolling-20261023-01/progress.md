@@ -317,3 +317,9 @@
 
 ## 2026-12-11 patrol + day shift (glm-5.4[1m])
 - Digest 52b645a (+12 candidates, 2 updates): ingest 12 → corpus 1684→1696 (queue/2026-12-11-1415); L1 inc-l1-29 12/12 (11 to_l2, 1 park 15907 Prompt2Fly vertical_port/asserted); arXiv 429 并行入库失败 → 串行后一次通过
+- L2 inc-l2-39 (6, 含抽查 15907): 1 P3/confirmed/to_l3 (16165 同规划器同预测器下去图记忆对照 + 十次种子重跑); 15907 Prompt2Fly 抽查改判 P1→P2/open_failure/park (L1"无成功率数字"不成立: Table II 38 提示×9 模型, Table III 真机 28 次 20 成功; 人在环监督与安全约束构成约束改变; 无对照故 incremental); 16041 P3→P2/pending_material/to_l2 ("GPC 21.4%"实为 SIMPLE 已发表数字); 16223 needs_material/to_l2 (缓存仅摘要); 16866 P3/pending_experiment/to_l2 (主比较未固定模型: 基线 Qwen3-VL-4B vs gpt-6-astra; K101 challenged_with_evidence); 16723 P2/park (有同栈 SF-NBV 同模型对照 34.00 对 50.50, 仍 incremental)
+- L2 inc-l2-40 (5): 4 P3/confirmed/to_l3 (16912 CodeScaff 从零 RL 0.0% 对加脚手架 97.9%/91.6%、DAgger 84.2% 对 BC 60.7%; 17072 有无技能同 agent 同预算 sim-to-real 30.0→89.4%; 17172 RCR 同数据同配方对照 重复循环率 12.7/35.8→0.4/3.3; 17324 PhysHow 物理通过 58.3→91.7%); 16456 P2/park (头条效率来自不含 OVL 的快慢框架)
+- **lead 范围裁定 (12-11)**: 16912 CodeScaff 收录范围内——coding agent 写的脚手架程序是监督链起点、学生从特权 RL 教师蒸馏, 对应 EVIDENCE"用教师轨迹训练学生"与 K503/K708, 区别于全链无 LLM/教师为脚本的 05836/15479/07980; 17324 PhysHow 按 B 类边界收录 (lead 12-07 先例), 保留项: G/C/Φ/场景采样/专家全由同一 agent 编写, 34 环境有独立审计
+- 抽查 seed 20261211 抽中 15907 (park 池唯一篇): L1 漏检 1 处 (Q1 asserted 应为 measured_own; vertical_port 应为 open_failure), 改判 P1→P2 仍 park; 欠账累计 3
+- 本班 6 个子任务 09:45–12:17 运行中断无回执 → L2 四批原样重派、日班两席半成品由接手席收尾
+- Day shift selection-035 (9725be9): 14378 DaP / 15093 RoboLive / 13899 CaP-Safe 发布 (ready 96→99); 15093 前席三处"渲染前修正"未回填脚本→判 fail 重做 1 次后过; RoboExam/CoEvoDAgger/LoopVLN/e2RUA 落选
