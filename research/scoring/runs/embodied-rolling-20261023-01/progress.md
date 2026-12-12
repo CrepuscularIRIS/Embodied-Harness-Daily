@@ -323,3 +323,7 @@
 - 抽查 seed 20261211 抽中 15907 (park 池唯一篇): L1 漏检 1 处 (Q1 asserted 应为 measured_own; vertical_port 应为 open_failure), 改判 P1→P2 仍 park; 欠账累计 3
 - 本班 6 个子任务 09:45–12:17 运行中断无回执 → L2 四批原样重派、日班两席半成品由接手席收尾
 - Day shift selection-035 (9725be9): 14378 DaP / 15093 RoboLive / 13899 CaP-Safe 发布 (ready 96→99); 15093 前席三处"渲染前修正"未回填脚本→判 fail 重做 1 次后过; RoboExam/CoEvoDAgger/LoopVLN/e2RUA 落选
+
+## 2026-12-12 patrol + day shift (glm-5.4[1m])
+- 12-11 18:17 → 12-12 06:17 四班无 collect 提交、差分 0; inbox_unique=220, corpus 1696
+- 当日池 12 篇 → Day shift selection-036 (54d88c3): 前席上下文耗尽中断 (留 17072 半成品、16912 仅渲染成品、/tmp 另有 17172 草稿)、接手席收尾; 发布 17072 OpenSauce / 16912 CodeScaff / 17172 PyRUA-Coder 1.0 (ready 99→102); 17072、16912 各重做 1 次 (对比度项首检不过), 17172 首检即过; SafeHive/PhysHow 首读落选; RoboExam 第 2 次、CoEvoDAgger 第 3 次、LoopVLN 第 4 次、e2RUA 第 4 次、Genie/AgentHOI 第 5 次、LabApprentice 第 11 次让位
