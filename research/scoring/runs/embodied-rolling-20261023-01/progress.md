@@ -327,3 +327,7 @@
 ## 2026-12-12 patrol + day shift (glm-5.4[1m])
 - 12-11 18:17 → 12-12 06:17 四班无 collect 提交、差分 0; inbox_unique=220, corpus 1696
 - 当日池 12 篇 → Day shift selection-036 (54d88c3): 前席上下文耗尽中断 (留 17072 半成品、16912 仅渲染成品、/tmp 另有 17172 草稿)、接手席收尾; 发布 17072 OpenSauce / 16912 CodeScaff / 17172 PyRUA-Coder 1.0 (ready 99→102); 17072、16912 各重做 1 次 (对比度项首检不过), 17172 首检即过; SafeHive/PhysHow 首读落选; RoboExam 第 2 次、CoEvoDAgger 第 3 次、LoopVLN 第 4 次、e2RUA 第 4 次、Genie/AgentHOI 第 5 次、LabApprentice 第 11 次让位
+
+## 2026-12-13 patrol + day shift (glm-5.4[1m])
+- 12-12 12:17 → 12-13 06:17 四班无 collect 提交、差分 0; inbox_unique=220, corpus 1696
+- 当日池 9 篇 (全部为再评估篇: 16165/17324 首读落选, 15228 第 2 次, 13474 第 3 次, 10501/08956 第 4 次, 06958/07435 第 5 次, 40568 第 11 次) → Day shift selection-037, 进行中
