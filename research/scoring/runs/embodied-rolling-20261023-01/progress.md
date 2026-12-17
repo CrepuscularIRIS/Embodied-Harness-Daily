@@ -339,3 +339,8 @@
 - L2 inc-l2-41 (6 + legacy 17223): 4 P3/confirmed/to_l3 (19034 冻结 VLA+直接控制备份 agent RoboCasa365 53.8→71.4、真机 12→94——L3 应写"监控仍弱、直接控制是主杠杆"; 17848 RCS×交还指令 把全程接管 83%→20%; 18192 CoGrow 判 A 类 assessed 但三分之二证据来自游戏, L3 按具身分量权衡; 17223 918 次运行仿真器终态读出: PASS 86 次中 84 次损坏/篡改、49 次推坏仅 1 次报告——作者自述 CI 过窄); 18043 RePract P3/pending_material/to_l2 (留出划分成立, 自适应生成器无固定/随机对照); 18284 P2/park (接口阶梯增益主要来自四视角观测); 18668 Thinker-RSI P2/park (Q1 升 measured_own 但 RSI 只在 2 任务×10 试验, 成本 2.5× token; Emb 侧不判 vertical_port)
 - 抽查 floor(10%×12)=1 但池 0, 欠账累计 4; legacy high 17223 (12-13 起) 本班取用
 - Day shift selection-038 (cd0c659): 发布 17324 PhysHow (新读数=C-037-1 rev1; 边界栏按修订口径写明验收检查由同一 agent 编写、审计无人工检视、能力主张=通过自动验收的环境合成) 与 13474 CoEvoDAgger (第 5 次评估入选: 问题与轴——不完美教师、整段接管伤保持、learner 在环、可逆树/交还——与 033-3 不同, 库内"保持/遗忘"轴 0 张); 各重做 1 次; ready 102→104。注: 巡检 commit 2859676 的不带路径 git commit 把日班席当时已暂存的 PhysHow 四文件 (r8 版) 带入, 日班 commit 只含其 r9 复跑改动; 成品内容不受影响。教训: 巡检提交必须 git add 显式路径后再 commit, 不能裸 git commit。
+
+## 2026-12-15 → 12-17 outage + recovery (glm-5.4[1m])
+- 12-15 06:17 ET 会话 native compaction 后 run_code 工具丢失; 12-15 06:17 → 12-17 06:17 共 12 班巡检 + 2 班日班无法执行; 期间未做任何写操作
+- 12-17 08:45 经 REA capture_process_scenario 恢复: ff 拉齐, 差分 fresh 36
+- 入库 +36 → corpus 1708→1744 (queue/2026-12-17-1356, rc=0); L1 材料已切 inc-l1-31 (36: abstract_intro 34 / abstract 2); **L1/L2 提取待子代理能力恢复**; 12-15/16/17 日班空过 (池 10: 19034/17848/18192/17223/18240 为 12-14 新进, 16165/15228/10501/08956/40568 为再评估篇; 12-14 批 12-21 滑出窗口)
