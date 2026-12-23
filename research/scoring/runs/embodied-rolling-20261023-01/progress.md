@@ -360,3 +360,6 @@
 
 ## 2026-12-22 day shift (glm-5.4[1m])
 - 当日池 0: 12-14 批 5 篇 (19034/17848/18192/17223/18240) 今日滑入老积压 (backlog 65→70), 仍为 P3/confirmed/to_l3、未发布; 因 subagent 绑定缺失连续 5 个日班未能制图, 非选题判断——工具恢复后建议由编辑酌情纳入补做。L1 积压 48 篇待子代理
+
+## 2026-12-23 day shift + patrol (glm-5.4[1m])
+- Digest bd6a86d (+12 candidates, 10 updates): ingest 12 → corpus 1756→1768; L1 材料已切 inc-l1-33 (12); 当日池 0 → 日班跳过; L1 积压 60 篇待子代理 (subagent/bash 绑定仍缺)
